@@ -3,9 +3,12 @@ utils::globalVariables(c("stock","..count..","group","harvest","run","is","fref"
 #' 
 #' @name kobePhaseMar
 #' @title Kobe Phase Plot with Marginal Densities
-#' @description 
-#' Plots a Kobe Phase Plot with marginal densities
-#' '      
+#' @description
+#' Plots a Kobe phase plot with marginal densities.
+#' \code{kobePhaseMar} draws the harvest density on the left.
+#' \code{kobePhaseMar2} draws the harvest density on the right and can place a fourth plot in the top-right corner.
+#' \code{kobePhaseMar3} draws both marginal densities above the phase plot.
+#'
 #' @aliases kobePhaseMar kobePhaseMar2 kobePhaseMar3
 #' 
 #' @param  pts data.frame with stock and harvest variables respresenting points for a year
@@ -24,9 +27,12 @@ utils::globalVariables(c("stock","..count..","group","harvest","run","is","fref"
 #' @param  layer a ggplot2 layer to add to phase plot
 #' @param  bref vertical seperation between quadants and reference line for marginal densities
 #' @param  fref horizontal seperation between quadants and reference line for marginal densities
+#' @param  fourth optional plot drawn in the top-right corner by \code{kobePhaseMar2}
 #' 
 #' @return a list with 3 ggplot objects, the 2 marginal densities and the phase plot
 #' @export kobePhaseMar
+#' @export kobePhaseMar2
+#' @export kobePhaseMar3
 #' @docType methods
 #' @rdname  kobePhaseMar-method
 #' 

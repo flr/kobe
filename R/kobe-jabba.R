@@ -18,7 +18,7 @@
 # if (FALSE){
 #   
 #   kb=kobeJabba(trajectories,1950)
-#   kobe:::kobePhaseMar3(subset(kb,year==2015))
+#   kobePhaseMar3(subset(kb,year==2015))
 # 
 #   }
 # 

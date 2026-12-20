@@ -274,15 +274,15 @@ geom_path(aes(x,y,group=level),colour="blue",
 
 
 ```{r mar2,echo=TRUE}
-kobe:::kobePhaseMar(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
+kobePhaseMar(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
 ```
 
 ```{r mar3,echo=TRUE}
-kobe:::kobePhaseMar2(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
+kobePhaseMar2(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
 ```
 
 ```{r mar4,echo=TRUE}
-kobe:::kobePhaseMar3(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
+kobePhaseMar3(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
 ```
 
 

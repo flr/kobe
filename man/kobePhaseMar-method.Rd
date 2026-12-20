@@ -13,6 +13,20 @@ kobePhaseMar(pts, trks = NULL, mns = FALSE, size = 1,
   col = colorRampPalette(c("orange", "blue"), space = "Lab"),
   shade = 0.5, col2 = grey(shade), col3 = grey(shade * 1.1),
   layer = NULL, bref = 1, fref = 1)
+
+kobePhaseMar2(pts, trks = NULL, mns = FALSE, size = 1,
+  xlab = expression(B:B[MSY]), ylab = expression(F:F[MSY]), xlim = 2,
+  ylim = xlim, quadcol = c("red", "green", "yellow", "yellow"),
+  col = colorRampPalette(c("orange", "blue"), space = "Lab"),
+  shade = 0.5, col2 = grey(shade), col3 = grey(shade * 1.1),
+  layer = NULL, bref = 1, fref = 1, fourth = NULL)
+
+kobePhaseMar3(pts, trks = NULL, mns = FALSE, size = 1,
+  xlab = expression(B:B[MSY]), ylab = expression(F:F[MSY]), xlim = 2,
+  ylim = xlim, quadcol = c("red", "green", "yellow", "yellow"),
+  col = colorRampPalette(c("orange", "blue"), space = "Lab"),
+  shade = 0.5, col2 = grey(shade), col3 = grey(shade * 1.1),
+  layer = NULL, bref = 1, fref = 1)
 }
 \arguments{
 \item{pts}{data.frame with stock and harvest variables respresenting points for a year}
@@ -46,13 +60,17 @@ kobePhaseMar(pts, trks = NULL, mns = FALSE, size = 1,
 \item{bref}{vertical seperation between quadants and reference line for marginal densities}
 
 \item{fref}{horizontal seperation between quadants and reference line for marginal densities}
+
+\item{fourth}{optional plot drawn in the top-right corner by \code{kobePhaseMar2}}
 }
 \value{
 a list with 3 ggplot objects, the 2 marginal densities and the phase plot
 }
 \description{
-Plots a Kobe Phase Plot with marginal densities
-'
+Plots a Kobe phase plot with marginal densities.
+\code{kobePhaseMar} draws the harvest density on the left.
+\code{kobePhaseMar2} draws the harvest density on the right and can place a fourth plot in the top-right corner.
+\code{kobePhaseMar3} draws both marginal densities above the phase plot.
 }
 \examples{
    \dontrun{rnorm(10)}

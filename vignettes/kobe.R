@@ -121,13 +121,13 @@ kobePhase() +
 ##                     theme(legend.position = "none")
 
 ## ----mar2,echo=TRUE------------------------------------------------------
-kobe:::kobePhaseMar(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
+kobePhaseMar(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
 
 ## ----mar3,echo=TRUE------------------------------------------------------
-kobe:::kobePhaseMar2(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
+kobePhaseMar2(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
 
 ## ----mar4,echo=TRUE------------------------------------------------------
-kobe:::kobePhaseMar3(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
+kobePhaseMar3(transform(yft2014,run=paste(scenario,method))[,c("stock","harvest","run")])
 
 ## ----mar5,eval=FALSE-----------------------------------------------------
 ## pie.dat=ddply(subset(sims,year==2010 & TAC==15000),.(Run),kobeSmry,o=T)
